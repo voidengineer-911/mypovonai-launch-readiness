@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "responsive": [{"viewportWidth": 390, "contentWidth": 390}, {"viewportWidth": 1280, "contentWidth": 1280}],
+  "keyboard": {"completed": true, "focusVisible": true},
+  "flow": {"expectedSteps": ["open-example", "read-result"], "completedSteps": ["open-example", "read-result"]},
+  "locale": {"expectedPath": "/ar/notes/demo", "actualPath": "/ar/notes/demo", "expectedLanguage": "ar-EG", "language": "ar-EG", "direction": "rtl"}
+}
